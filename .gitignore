@@ -1,0 +1,12 @@
+# OS cruft
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+
+# Site build/cache (none yet)
+
+# Temporarily ignore problematic favicon until OneDrive makes it local
+images/favicon.ico
